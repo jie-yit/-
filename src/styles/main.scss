@@ -1,0 +1,68 @@
+@use "variables.scss" as *;
+@use "mixins.scss" as *;
+
+.theme-dark {
+  --bg-color: #1a1a2e;
+  --bg-white: #16213e;
+  --bg-gray: #0f3460;
+  --text-primary: #ffffff;
+  --text-color: #eaeaea;
+  --text-regular: #b8b8d0;
+  --text-secondary: #8888a0;
+  --border-color: #3a3a5a;
+  --border-light: #2a2a4a;
+  
+  background-color: var(--bg-color);
+  
+  .header {
+    background: var(--bg-white);
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.3);
+  }
+  
+  .bottom-nav {
+    background: var(--bg-white);
+    box-shadow: 0 -4px 20px rgba(0, 0, 0, 0.3);
+  }
+  
+  .admin-view {
+    background: var(--bg-color);
+  }
+  
+  .settings-view {
+    background: var(--bg-color);
+  }
+}
+
+.theme-auto {
+  @media (prefers-color-scheme: dark) {
+    --bg-color: #1a1a2e;
+    --bg-white: #16213e;
+    --bg-gray: #0f3460;
+    --text-primary: #ffffff;
+    --text-color: #eaeaea;
+    --text-regular: #b8b8d0;
+    --text-secondary: #8888a0;
+    --border-color: #3a3a5a;
+    --border-light: #2a2a4a;
+    
+    background-color: var(--bg-color);
+    
+    .header {
+      background: var(--bg-white);
+      box-shadow: 0 2px 8px rgba(0, 0, 0, 0.3);
+    }
+    
+    .bottom-nav {
+      background: var(--bg-white);
+      box-shadow: 0 -4px 20px rgba(0, 0, 0, 0.3);
+    }
+    
+    .admin-view {
+      background: var(--bg-color);
+    }
+    
+    .settings-view {
+      background: var(--bg-color);
+    }
+  }
+}
